@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Testimonial Section</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background: linear-gradient(
+          to bottom right,
+          #1a1a1a 60%,
+          #fc8867,
+          #5f30f8
+        );
+        color: #fff;
+        font-family: 'Poppins', sans-serif;
+      }
+      .testimonial-card {
+        background-color: #1e1e1e;
+        border-radius: 15px;
+        padding: 25px;
+        text-align: center;
+        min-height: 340px;
+        box-shadow: 0 4px 10px rgba(33, 33, 33, 0,);
+      }
+      .testimonial-card img {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        margin-top: 15px;
+      }
+      .star {
+        color: #ffd700;
+        font-size: 20px;
+      }
+      .star.text-secondary {
+        color: #555;
+      }
+      .arrow-btn {
+        background-color: #2d272a;
+        border: none;
+        color: white;
+        padding: 10px 15px;
+        border-radius: 10px;
+        transition: 0.3s;
+      }
+      .arrow-btn:hover {
+        background-color: rgba(43, 39, 41, 0,7);
+      }
+      .section-title {
+        font-weight: bold;
+        font-size: 2.2rem;
+        background: linear-gradient(to right, #a855f7, #6366f1);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .text-muted {
+        color: #bbb !important;
+      }
+      .star-gold {
+        color: #ffd700;
+      }
+      .testimonial-slider {
+        position: relative;
+        overflow: hidden;
+      }
+      .testimonial-track {
+        display: flex;
+        gap: 1rem;
+        transition: transform 0.5s ease;
+      }
+      .testimonial-track .col {
+        flex: 0 0 calc(25% - 1rem);
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div class="container py-5">
+      <div class="mb-4">
+        <h2 class="section-title">Testimonial</h2>
+        <p class="text-muted">
+          ini adalah nama namakaryawan dan rating bintangnya
+        </p>
+      </div>
+
+      <div class="d-flex justify-content-end mb-3 gap-2">
+        <button class="arrow-btn" id="prevBtn">
+          <span class="material-symbols-outlined">arrow_left_alt</span>
+        </button>
+        <button class="arrow-btn" id="nextBtn">
+          <span class="material-symbols-outlined">arrow_right_alt</span>
+        </button>
+      </div>
+
+      <div class="testimonial-slider">
+        <div class="testimonial-track">
+          <div class="col">
+            <div class="testimonial-card">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod
+                optio voluptas obcaecati quia aut quidem sapiente eligendi
+                mollitia sint soluta ipsum.
+              </p>
+              <div class="mb-2">
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+              </div>
+              <img
+                src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp"
+                alt="user"
+              />
+              <h6 class="mt-2 mb-0">iva</h6>
+              <small class="text-muted">pegawai PNS</small>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="testimonial-card">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod
+                optio voluptas obcaecati quia aut quidem sapiente eligendi
+                mollitia sint soluta ipsum.
+              </p>
+              <div class="mb-2">
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+              </div>
+              <img
+                src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp"
+                alt="user"
+              />
+              <h6 class="mt-2 mb-0">dapi</h6>
+              <small class="text-muted">tukang kayu</small>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="testimonial-card">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod
+                optio voluptas obcaecati quia aut quidem sapiente eligendi
+                mollitia sint soluta ipsum.
+              </p>
+              <div class="mb-2">
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined">star</span>
+              </div>
+              <img
+                src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp"
+                alt="user"
+              />
+              <h6 class="mt-2 mb-0">dapa</h6>
+              <small class="text-muted">nelayan</small>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="testimonial-card">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod
+                optio voluptas obcaecati quia aut quidem sapiente eligendi
+                mollitia sint soluta ipsum.
+              </p>
+              <div class="mb-2">
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+              </div>
+              <img
+                src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp"
+                alt="user"
+              />
+              <h6 class="mt-2 mb-0">ata</h6>
+              <small class="text-muted">Peternak</small>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="testimonial-card">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod
+                optio voluptas obcaecati quia aut quidem sapiente eligendi
+                mollitia sint soluta ipsum.
+              </p>
+              <div class="mb-2">
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+              </div>
+              <img
+                src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp"
+                alt="user"
+              />
+              <h6 class="mt-2 mb-0">siapa aku</h6>
+              <small class="text-muted">Designer</small>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="testimonial-card">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod
+                optio voluptas obcaecati quia aut quidem sapiente eligendi
+                mollitia sint soluta ipsum.
+              </p>
+              <div class="mb-2">
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+              </div>
+              <img
+                src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp"
+                alt="user"
+              />
+              <h6 class="mt-2 mb-0">binggung</h6>
+              <small class="text-muted">gatau</small>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="testimonial-card">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod
+                optio voluptas obcaecati quia aut quidem sapiente eligendi
+                mollitia sint soluta ipsum.
+              </p>
+              <div class="mb-2">
+                <span class="material-symbols-outlined star-gold">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+                <span class="material-symbols-outlined">star</span>
+              </div>
+              <img
+                src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp"
+                alt="user"
+              />
+              <h6 class="mt-2 mb-0">sujono</h6>
+              <small class="text-muted">jual prabot</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const track = document.querySelector(".testimonial-track");
+      const prevBtn = document.getElementById("prevBtn");
+      const nextBtn = document.getElementById("nextBtn");
+
+      let currentIndex = 0;
+      const cardWidth = track.querySelector(".col").offsetWidth + 16;
+      const totalCards = track.querySelectorAll(".col").length;
+      const visibleCards = 5;
+
+      nextBtn.addEventListener("click", () => {
+        if (currentIndex < totalCards - visibleCards) {
+          currentIndex++;
+          track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+        }
+      });
+
+      prevBtn.addEventListener("click", () => {
+        if (currentIndex > 0) {
+          currentIndex--;
+          track.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+        }
+      });
+    </script>
+  </body>
+</html>
